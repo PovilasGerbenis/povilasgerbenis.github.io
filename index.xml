@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Povilo puslapis</title>
+    <link>https://povilasgerbenis.github.io/</link>
+    <description>Recent content on Povilo puslapis</description>
+    <generator>Hugo</generator>
+    <language>lt-lt</language>
+    <lastBuildDate>Thu, 07 May 2026 03:07:18 +0300</lastBuildDate>
+    <atom:link href="https://povilasgerbenis.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pirmas Postas</title>
+      <link>https://povilasgerbenis.github.io/posts/pirmas-postas/</link>
+      <pubDate>Thu, 07 May 2026 03:07:18 +0300</pubDate>
+      <guid>https://povilasgerbenis.github.io/posts/pirmas-postas/</guid>
+      <description>&lt;p&gt;Tai mano pirmasis Hugo puslapis.&lt;/p&gt;&#xA;&lt;p&gt;Sukūriau jį laboratoriniam darbui.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
